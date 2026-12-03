@@ -1,8 +1,10 @@
 {
   "defaults": {
     "PKHM FANCY BETTA_MALE (A)": { "price": 400.00, "pack": 360 },
-    "": { "price": 12.00, "pack": 100 },
-    "": { "price": 8.00, "pack": 45 }
+    "PKHM STAR DUST_MALE (SD)": { "price": 0.00, "pack": 360 },
+    "PKHM BLUE RIM GRADE A_MALE (R)": { "price": 0.00, "pack": 360 },
+    "HM-FEATHER TAILBETTA_MALE (HF)": { "price": 0.00, "pack": 360 },
+    "PKHM THAI FLAG BETTA_MALE (TH)": { "price": 0.00, "pack": 360 }
   },
   "fish": {}
 }
